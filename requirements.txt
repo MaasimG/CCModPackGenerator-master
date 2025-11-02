@@ -1,0 +1,13 @@
+# CCModPack Generator - Python Requirements
+# This project uses only Python standard library
+# Python 3.7+ required
+
+# No external dependencies required
+# The following standard library modules are used:
+# - xml.etree.ElementTree (XML parsing and generation)
+# - xml.dom.minidom (Pretty printing XML)
+# - dataclasses (Configuration data structures)
+# - argparse (Command-line interface)
+# - pathlib (Path handling)
+# - typing (Type annotations)
+# - enum (Enumerations)
